@@ -1,0 +1,45 @@
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    background: url("assets/IMG-20251207-WA0017.jpg");
+    background-repeat:no-repeat;
+    background-size: cover;
+    
+}
+
+
+h2{
+    color: white;
+   text-align: center;
+}
+
+
+.A-propos{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+
+}
+
+.list1{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-around;
+
+}
+.list2{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-around;
+
+}
+
+.test{
+    width: 100%;
+}
